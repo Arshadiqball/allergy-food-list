@@ -1,0 +1,13 @@
+{
+  "allowed": [
+    "peanuts",
+    "milk",
+    "eggs",
+    "sesame"
+  ],
+  "picked": [
+    "peanuts",
+    "milk",
+    "eggs"
+  ]
+}
